@@ -68,6 +68,25 @@
   window.addEventListener("resize", updateOnScroll);
   updateOnScroll();
 
+
+  const qualificationTabs = Array.from(document.querySelectorAll(".qualification-tab"));
+  const qualificationPanels = Array.from(document.querySelectorAll(".qualification-content"));
+  qualificationTabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      const targetId = tab.dataset.target;
+      qualificationTabs.forEach((item) => {
+        const selected = item === tab;
+        item.classList.toggle("is-active", selected);
+        item.setAttribute("aria-selected", String(selected));
+      });
+      qualificationPanels.forEach((panel) => {
+        const selected = panel.id === targetId;
+        panel.hidden = !selected;
+        panel.classList.toggle("is-active", selected);
+      });
+    });
+  });
+
   const revealItems = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
     const observer = new IntersectionObserver((entries, currentObserver) => {

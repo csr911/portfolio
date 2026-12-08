@@ -11,6 +11,7 @@ A responsive personal portfolio highlighting my work across software development
 - Introduction and professional focus
 - About and current work
 - Professional experience at Cognizant
+- Qualification timeline with Education and Work tabs
 - Technical skills across Azure, IaC, .NET and operations
 - Selected projects
 - Education and certifications

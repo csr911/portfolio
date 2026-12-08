@@ -28,6 +28,7 @@
         <a class="nav-link active-link" href="#home">Home</a>
         <a class="nav-link" href="#about">About</a>
         <a class="nav-link" href="#experience">Experience</a>
+        <a class="nav-link" href="#qualification">Qualification</a>
         <a class="nav-link" href="#skills">Skills</a>
         <a class="nav-link" href="#projects">Projects</a>
         <a class="nav-link" href="#contact">Contact</a>
@@ -61,7 +62,7 @@
           <div class="visual-orbit orbit-one"></div>
           <div class="visual-orbit orbit-two"></div>
           <div class="portrait-frame">
-            <img src="./assets/img/sarwan_inter.jpg" alt="Sarwan Reddy Cidde" class="portrait" fetchpriority="high">
+            <img src="./assets/img/sarwan-profile.jpg" alt="Sarwan Reddy Cidde" class="portrait" fetchpriority="high">
           </div>
           <div class="floating-card card-role">
             <span class="status-dot"></span>
@@ -233,33 +234,112 @@
       </div>
     </section>
 
-    <section class="section section-space" id="education">
+        <section class="section section-space section-muted" id="qualification">
       <div class="container">
         <div class="section-heading reveal">
-          <p class="eyebrow"><span class="eyebrow-line"></span> EDUCATION & LEARNING</p>
-          <h2>Grounded in fundamentals.<br><span class="gradient-text">Growing through practice.</span></h2>
+          <p class="eyebrow"><span class="eyebrow-line"></span> PROFESSIONAL & ACADEMIC JOURNEY</p>
+          <h2>Qualification<span class="gradient-text">.</span></h2>
+          <p class="section-intro">My journey — the foundations I built and the work I continue to grow through.</p>
         </div>
-        <div class="education-layout">
-          <article class="education-card panel reveal">
-            <span class="education-icon"><i class="uil uil-graduation-cap"></i></span>
-            <div class="education-year">SEP 2021 — JUL 2025</div>
-            <h3>B.Tech in Artificial Intelligence</h3>
-            <p>SRM Institute of Science and Technology, Chennai</p>
-            <span class="education-score">CGPA <strong>8.51</strong></span>
-          </article>
-          <div class="learning-card panel reveal reveal-delay">
-            <div class="learning-head"><span class="skill-icon"><i class="uil uil-award"></i></span><div><p class="eyebrow">CONTINUOUS LEARNING</p><h3>Certifications & foundations</h3></div></div>
-            <p class="learning-copy">Recent credentials and learning milestones across AI tooling, developer productivity and cloud-oriented engineering.</p>
-            <div class="cert-list">
-              <span>Claude Code</span>
-              <span>Agentic AI Foundation</span>
-              <span>Prompt Engineering Foundation</span>
-              <span>GitHub Copilot</span>
-              <span>Build with Gemini</span>
-              <span>Codex Deployment Practitioner</span>
-            </div>
-            <p class="learning-footnote">Credential names are listed here; credential links and issue dates can be added as you share them.</p>
+
+        <div class="qualification-shell panel reveal">
+          <div class="qualification-tabs" role="tablist" aria-label="Qualification categories">
+            <button class="qualification-tab is-active" id="tab-education" type="button" role="tab"
+              aria-selected="true" aria-controls="qualification-education" data-target="qualification-education">
+              <i class="uil uil-graduation-cap" aria-hidden="true"></i> Education
+            </button>
+            <button class="qualification-tab" id="tab-work" type="button" role="tab"
+              aria-selected="false" aria-controls="qualification-work" data-target="qualification-work">
+              <i class="uil uil-briefcase-alt" aria-hidden="true"></i> Work
+            </button>
           </div>
+
+          <div class="qualification-content is-active" id="qualification-education" role="tabpanel"
+            aria-labelledby="tab-education">
+            <div class="qualification-timeline">
+              <article class="qualification-entry">
+                <div class="qualification-date">2017 — 2019</div>
+                <div class="qualification-marker"><span></span></div>
+                <div class="qualification-entry-card">
+                  <span class="qualification-kicker">SCHOOL EDUCATION</span>
+                  <h3>9th & 10th Grades</h3>
+                  <p>Viswa Bharathi School</p>
+                </div>
+              </article>
+              <article class="qualification-entry">
+                <div class="qualification-date">2019 — 2021</div>
+                <div class="qualification-marker"><span></span></div>
+                <div class="qualification-entry-card">
+                  <span class="qualification-kicker">INTERMEDIATE</span>
+                  <h3>11th & 12th Grades</h3>
+                  <p>Narayana Junior College</p>
+                </div>
+              </article>
+              <article class="qualification-entry">
+                <div class="qualification-date">2021 — 2025</div>
+                <div class="qualification-marker"><span></span></div>
+                <div class="qualification-entry-card">
+                  <span class="qualification-kicker">UNDERGRADUATE</span>
+                  <h3>Bachelor of Technology</h3>
+                  <p>Artificial Intelligence · SRM Institute of Science and Technology (SRMIST)</p>
+                  <span class="qualification-result">CGPA 8.51</span>
+                </div>
+              </article>
+              <article class="qualification-entry">
+                <div class="qualification-date">2025 — ...</div>
+                <div class="qualification-marker"><span></span></div>
+                <div class="qualification-entry-card qualification-future">
+                  <span class="qualification-kicker">THE JOURNEY CONTINUES</span>
+                  <h3>🤔 fingers crossed 🤞</h3>
+                  <p>Still learning, building and looking forward to what comes next.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="qualification-content" id="qualification-work" role="tabpanel"
+            aria-labelledby="tab-work" hidden>
+            <div class="qualification-timeline">
+              <article class="qualification-entry">
+                <div class="qualification-date">JAN 2025 — AUG 2025</div>
+                <div class="qualification-marker"><span></span></div>
+                <div class="qualification-entry-card">
+                  <span class="qualification-kicker">COGNIZANT TECHNOLOGY SOLUTIONS</span>
+                  <h3>Software Engineering Intern</h3>
+                  <p>Enterprise Application Delivery · Bengaluru, India</p>
+                  <p class="qualification-description">Built foundational enterprise application components in C# and .NET while adopting Agile delivery practices and Azure workflows.</p>
+                </div>
+              </article>
+              <article class="qualification-entry">
+                <div class="qualification-date">AUG 2025 — PRESENT</div>
+                <div class="qualification-marker"><span class="qualification-current"></span></div>
+                <div class="qualification-entry-card">
+                  <span class="qualification-kicker">COGNIZANT TECHNOLOGY SOLUTIONS · ALASKA AIRLINES</span>
+                  <h3>Software Developer</h3>
+                  <p>Alaska Airlines Account · Bengaluru, India</p>
+                  <p class="qualification-description">Supporting airline operations through incident triage, release coordination, Azure infrastructure provisioning, SQL migrations and C#/.NET application sustainment.</p>
+                  <div class="tech-tags"><span>Azure</span><span>Terraform</span><span>ARM Templates</span><span>Azure DevOps</span><span>C# / .NET</span></div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="learning-card panel qualification-certifications reveal">
+          <div class="learning-head">
+            <span class="skill-icon"><i class="uil uil-award"></i></span>
+            <div><p class="eyebrow">CONTINUOUS LEARNING</p><h3>Certifications & foundations</h3></div>
+          </div>
+          <p class="learning-copy">Credentials listed in my current résumé.</p>
+          <div class="cert-list">
+            <span>Claude Code</span>
+            <span>Agentic AI Foundation</span>
+            <span>Prompt Engineering Foundation</span>
+            <span>GitHub Copilot</span>
+            <span>Build with Gemini</span>
+            <span>Codex Deployment Practitioner</span>
+          </div>
+          <p class="learning-footnote">Credential links and issue dates can be added alongside the certificates.</p>
         </div>
       </div>
     </section>
